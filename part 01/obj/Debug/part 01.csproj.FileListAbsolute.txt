@@ -1,0 +1,33 @@
+C:\Users\adnan\Desktop\ecm\part 01\obj\Debug\part 01.csproj.AssemblyReference.cache
+C:\Users\adnan\Desktop\ecm\part 01\obj\Debug\Interop.WMPLib.dll
+C:\Users\adnan\Desktop\ecm\part 01\obj\Debug\AxInterop.WMPLib.dll
+C:\Users\adnan\Desktop\ecm\part 01\obj\Debug\part 01.csproj.ResolveComReference.cache
+C:\Users\adnan\Desktop\ecm\part 01\bin\Debug\part 01.exe.config
+C:\Users\adnan\Desktop\ecm\part 01\bin\Debug\part 01.exe
+C:\Users\adnan\Desktop\ecm\part 01\bin\Debug\part 01.pdb
+C:\Users\adnan\Desktop\ecm\part 01\bin\Debug\Interop.WMPLib.dll
+C:\Users\adnan\Desktop\ecm\part 01\bin\Debug\AxInterop.WMPLib.dll
+C:\Users\adnan\Desktop\ecm\part 01\obj\Debug\part_01.AdminDashboard.resources
+C:\Users\adnan\Desktop\ecm\part 01\obj\Debug\part_01.axWindowsMediaPlayer1.resources
+C:\Users\adnan\Desktop\ecm\part 01\obj\Debug\part_01.CourseCRUDForm.resources
+C:\Users\adnan\Desktop\ecm\part 01\obj\Debug\part_01.Curriculum.resources
+C:\Users\adnan\Desktop\ecm\part 01\obj\Debug\part_01.DeshboardAddUser.resources
+C:\Users\adnan\Desktop\ecm\part 01\obj\Debug\part_01.HomePage.resources
+C:\Users\adnan\Desktop\ecm\part 01\obj\Debug\part_01.InstructorInfo.resources
+C:\Users\adnan\Desktop\ecm\part 01\obj\Debug\part_01.StudentInfo.resources
+C:\Users\adnan\Desktop\ecm\part 01\obj\Debug\part_01.InsCourse.resources
+C:\Users\adnan\Desktop\ecm\part 01\obj\Debug\part_01.Instructor.resources
+C:\Users\adnan\Desktop\ecm\part 01\obj\Debug\part_01.Login.resources
+C:\Users\adnan\Desktop\ecm\part 01\obj\Debug\part_01.MyCourse.resources
+C:\Users\adnan\Desktop\ecm\part 01\obj\Debug\part_01.Properties.Resources.resources
+C:\Users\adnan\Desktop\ecm\part 01\obj\Debug\part_01.Registration.resources
+C:\Users\adnan\Desktop\ecm\part 01\obj\Debug\part_01.StudentDashboard.resources
+C:\Users\adnan\Desktop\ecm\part 01\obj\Debug\part_01.StudentList.resources
+C:\Users\adnan\Desktop\ecm\part 01\obj\Debug\part 01.csproj.GenerateResource.cache
+C:\Users\adnan\Desktop\ecm\part 01\obj\Debug\part 01.csproj.CoreCompileInputs.cache
+C:\Users\adnan\Desktop\ecm\part 01\obj\Debug\part 01.exe
+C:\Users\adnan\Desktop\ecm\part 01\obj\Debug\part 01.pdb
+C:\Users\adnan\Desktop\ecm\part 01\obj\Debug\part_01.AssignmentUpload.resources
+C:\Users\adnan\Desktop\ecm\part 01\obj\Debug\part_01.StudentAssignments.resources
+C:\Users\adnan\Desktop\ecm\part 01\obj\Debug\part_01.ForgotPassword.resources
+C:\Users\adnan\Desktop\ecm\part 01\obj\Debug\part_01.Contact.resources
